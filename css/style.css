@@ -76,7 +76,8 @@ ul {
 }
 /* limitar "espaço" do conteudo da p */
 .container {
-  max-width: var(--container); largura maxi
+  /* largura maxima */
+  max-width: var(--container);
   margin: 0 auto;
   padding: 0 1.5rem;
 }
@@ -108,7 +109,8 @@ ul {
 }
 /* conteudo interno */
 .header-content {
-  display: flex; define como os elementos sao organizados
+  /* define como os elementos sao organizados */
+  display: flex; 
   align-items: center;
   justify-content: space-between;
   padding: 1rem 1.5rem;
@@ -218,6 +220,7 @@ ul {
 .hero-buttons {
   display: flex;
   gap: 1rem;
+  /* quebrar linha */
   flex-wrap: wrap;
 }
 
