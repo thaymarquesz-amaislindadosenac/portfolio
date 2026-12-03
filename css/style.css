@@ -17,6 +17,7 @@
   --azul: #1a3a6b;
   --laranja: #f7941d;
   --laranja-escuro: #c06800; /* WCAG AA sobre branco */
+  --paulo: #e40bd9;
   --bg: #ffffff;
   --bg-alt: #f8f9fa;
   --text: #333333;
@@ -30,8 +31,8 @@
   --container: 1100px;
   --gap: 2rem;
   /* Sombras */
-  --shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
-  --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.12);
+  --shadow: 0 2px 12px rgb(161, 0, 89);
+  --shadow-hover: 0 8px 24px rgba(219, 17, 17, 0.801);
   /* Transição */
   --transition: all 0.3s ease;
 }
@@ -55,9 +56,7 @@ body {
   background: var(--bg);
   color: var(--text);
   line-height: 1.6;
-  transition:
-    background 0.3s,
-    color 0.3s;
+  transition: color 0.3s;
 }
 img {
   max-width: 100%;
@@ -70,13 +69,14 @@ a {
   transition: var(--transition);
 }
 a:hover {
-  color: var(--laranja-escuro);
+  color: var(--paulo);
 }
 ul {
   list-style: none;
 }
+/* limitar "espaço" do conteudo da p */
 .container {
-  max-width: var(--container);
+  max-width: var(--container); largura maxi
   margin: 0 auto;
   padding: 0 1.5rem;
 }
@@ -106,15 +106,16 @@ ul {
 .header.scrolled {
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
 }
+/* conteudo interno */
 .header-content {
-  display: flex;
+  display: flex; define como os elementos sao organizados
   align-items: center;
   justify-content: space-between;
   padding: 1rem 1.5rem;
 }
 .logo {
-  font-size: 1.5rem;
-  font-weight: 700;
+  font-size: 1.5rem; tamanho da fonte  
+  font-weight: 700; espessura da fonte
   color: white;
   text-decoration: none;
 }
@@ -146,6 +147,7 @@ ul {
 .nav-menu.aberto ul {
   display: flex;
 }
+/* seleciona tds os links */
 .nav-menu a {
   color: white;
   padding: 0.8rem 1.5rem;
@@ -155,7 +157,7 @@ ul {
 .nav-menu a:hover {
   color: var(--laranja);
 }
-/* Theme Toggle */
+/* Tema do site */
 .theme-toggle {
   background: none;
   border: 2px solid rgba(255, 255, 255, 0.3);
@@ -166,6 +168,7 @@ ul {
   border-radius: 50%;
   transition: var(--transition);
 }
+/* mouse passou por cima */
 .theme-toggle:hover {
   border-color: var(--laranja);
 }
@@ -189,16 +192,19 @@ ul {
   border-radius: 50%;
   opacity: 0.08;
 }
+/* secao de destaque do site  */
 .hero-content {
   position: relative;
   z-index: 1;
 }
+/* titulo */
 .hero-greeting {
   font-size: 1.1rem;
   color: var(--laranja);
   font-weight: 600;
-  margin-bottom: 0.5rem;
+  margin-bottom: 2rem;
 }
+/* titulo principal */
 .hero-title {
   font-size: clamp(2.5rem, 6vw, 4rem);
   font-weight: 700;
@@ -214,6 +220,7 @@ ul {
   gap: 1rem;
   flex-wrap: wrap;
 }
+
 /* === BOTÕES === */
 .btn {
   display: inline-flex;
